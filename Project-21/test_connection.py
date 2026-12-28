@@ -13,6 +13,7 @@ class TestConnection(unittest.TestCase):
 
     def setUp(self):
         self.device = MagicMock()
+        self.device.device_type = "cisco_ios"
         self.device.name = "Router_1"
         self.device.ip = "192.168.20.1"
         self.device.username = "test_user"

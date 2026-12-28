@@ -11,3 +11,4 @@ __pycache__/
 # Project-21 log files
 Project-21/logs/
 *.log
+.env
