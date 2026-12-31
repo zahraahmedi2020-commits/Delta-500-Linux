@@ -2,7 +2,7 @@
 from device import Device
 from device_manager import DeviceManager
 from connection import connect_device
-from commands import get_device_info
+from commands import execute_device_command
 from device_simulator import simulate_device_metrics
 from health_evaluator import evaluate_device_health
 from alert_manager import generate_alert
@@ -37,8 +37,9 @@ def main():
 
         if connection:
             try:
-                output = get_device_info(
+                output = execute_device_command(
                     connection,
+                    router.device_type,
                     "show ip interface brief"
                 )
                 print(output)
